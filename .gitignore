@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+virtual/
+
+# Environment files and secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and generated outputs
+logs/
+profiling_results/
+report_results/
+final_recommendations/
+
+# Data and local databases
+data/uploads/
+data/transformations/
+data/status/
+data/schemas/
+backend/my_database.db
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Build / archives
+*.zip
+
+# Streamlit / runtime artifacts
+.streamlit/
